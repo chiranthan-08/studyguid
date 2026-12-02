@@ -1,0 +1,62 @@
+@media print {
+  @page {
+    size: A4;
+    margin: 16mm 14mm;
+  }
+
+  body {
+    background-color: #FFFFFF !important;
+    color: #222222 !important;
+    font-size: 10.5pt;
+  }
+
+  .handbook-sidebar,
+  .sidebar-backdrop,
+  .mobile-topbar,
+  .handbook-toolbar,
+  .page-nav-strip .nav-buttons-group,
+  .handbook-footer,
+  .no-print {
+    display: none !important;
+  }
+
+  .handbook-main {
+    margin-left: 0 !important;
+  }
+
+  .pdf-page-container {
+    max-width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  .pdf-sheet {
+    box-shadow: none !important;
+    border: none !important;
+    border-radius: 0 !important;
+  }
+
+  .pdf-sheet-body {
+    padding: 0.5rem 0 !important;
+  }
+
+  .handbook-card,
+  .callout-box,
+  .qa-item,
+  .table-wrapper {
+    break-inside: avoid;
+    box-shadow: none !important;
+  }
+
+  .print-chapter-break {
+    page-break-before: always;
+    break-before: page;
+  }
+
+  a[href^="http"]::after {
+    content: " (" attr(href) ")";
+    font-size: 0.78em;
+    color: #665C53;
+    word-break: break-all;
+  }
+}
